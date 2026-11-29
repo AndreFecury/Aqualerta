@@ -209,3 +209,6 @@ Dúvida, sugestão ou erro no app: [aquaalerta.app@gmail.com](mailto:aquaalerta.
 Feito por [André Fecury](https://github.com/AndreFecury), em Manaus.
 
 <sub>Artes em pixel art feitas sob medida para este projeto, geradas como SVG animado.</sub>
+
+
+<sub>© 2026 AquaAlerta. Todos os direitos reservados. Os dados exibidos pertencem às suas fontes e seguem os termos de cada uma.</sub>
